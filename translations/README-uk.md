@@ -1234,7 +1234,7 @@
 ## Оновіть своє резюме
 
 - Дивіться інформацію про підготовку резюме в книгах "Cracking The Coding Interview" і "Programming Interviews Exposed"
-- ["This Is What A GOOD Resume Should Look Like" by Gayle McDowell (author of Cracking the Coding Interview)](https://www.careercup.com/resume),
+- ["This Is What A GOOD Resume Should Look Like" by Gayle McDowell (author of Cracking the Coding Interview)](https://web.archive.org/web/20240515023235/https://www.careercup.com/resume),
     - Примітка авторки: «Це поради для резюме, орієнтованого на США. До CV в Індії та інших країнах висуваються інші вимоги, хоча багато рекомендацій будуть однаковими».
 - ["Step-by-step resume guide" by Tech Interview Handbook](https://www.techinterviewhandbook.org/resume/guide)
     - Докладний посібник про те, як створити резюме з нуля, написати ефективний текст, оптимізувати його та перевірити результат

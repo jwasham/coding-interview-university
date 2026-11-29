@@ -1267,7 +1267,6 @@
       - Інтенсивний курс для LeetCode. Охоплює шаблони, узагальнені на основі тисяч задач.
 
 Пробні співбесіди:
-- [Gainlo.co: Mock interviewers from big companies](http://www.gainlo.co/#!/) — я користувався цим сервісом, і він допоміг мені почуватися спокійніше під час телефонної та очної співбесід
 - [Pramp: Mock interviews from/with peers](https://www.pramp.com/) — модель взаємної практики співбесід між користувачами
 - [interviewing.io: Practice mock interview with senior engineers](https://interviewing.io) — анонімні алгоритмічні співбесіди та співбесіди з проєктування систем зі старшими інженерами з FAANG
 - [Meetapro: Mock interviews with top FAANG interviewers](https://meetapro.com/?utm_source=ciu) — платформа пробних співбесід і коучингу за принципом Airbnb.
@@ -1810,7 +1809,7 @@
 - ### Дискретна математика
     - [Computer Science 70, 001 - Spring 2015 - Discrete Mathematics and Probability Theory](http://www.infocobuild.com/education/audio-video-courses/computer-science/cs70-spring2015-berkeley.html)
     - [Discrete Mathematics by Shai Simonson (19 videos)](https://www.youtube.com/playlist?list=PLWX710qNZo_sNlSWRMVIh6kfTjolNaZ8t)
-    - [Discrete Mathematics By IIT Ropar NPTEL](https://nptel.ac.in/courses/106/106/106106183/)
+    - [Discrete Mathematics By IIT Ropar NPTEL](https://nptel.ac.in/courses/106106183/)
 
 ---
 

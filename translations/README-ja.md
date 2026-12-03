@@ -1367,7 +1367,7 @@ Anki 形式のフラッシュカード データベース: https://ankiweb.net/s
 		- [キーと値のデータベースを設計する](http://www.slideshare.net/dvirsky/introduction-to-redis)
 		- [写真共有システムを設計する](http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html)
 		- [推奨システムの設計](http://ijcai13.org/files/tutorial_slides/td3.pdf)
-		- [URL 短縮システムの設計: 上記からコピー](h​​ttp://www.hiredintech.com/system-design/the-system-design-process/)
+		- [URL 短縮システムの設計: 上記からコピー](https://www.hiredintech.com/system-design/the-system-design-process/)
 		- [キャッシュ システムの設計](https://web.archive.org/web/20220217064329/https://adayinthelifeof.nl/2011/02/06/memcache-internals/)
 
 ## 追加の学習
@@ -1449,7 +1449,7 @@ Anki 形式のフラッシュカード データベース: https://ankiweb.net/s
 	- 最初に情報理論のビデオを必ず視聴してください
 	- コンピューターマニア (ビデオ):
 		- [圧縮](https://www.youtube.com/watch?v=Lto-ajuqW3w)
-		- [圧縮におけるエントロピー](h​​ttps://www.youtube.com/watch?v=M5c_RFKVkko)
+		- [圧縮におけるエントロピー](https://www.youtube.com/watch?v=M5c_RFKVkko)
 		- [逆さまの木 (ハフマンの木)](https://www.youtube.com/watch?v=umTbivyJoiI)
 		- [おまけ/トリッツ - ハフマン ツリー](https://www.youtube.com/watch?v=DV8efuB3h2g)
 		- [テキストのエレガントな圧縮 (LZ 77 メソッド)](https://www.youtube.com/watch?v=goOa3DGezUA)

@@ -1245,7 +1245,7 @@ Graphs can be used to represent many problems in computer science, so this secti
 - See Resume prep information in the books: "Cracking The Coding Interview" and "Programming Interviews Exposed"
 - ["This Is What A GOOD Resume Should Look Like" by Gayle McDowell (author of Cracking the Coding Interview)](https://web.archive.org/web/20240515023235/https://www.careercup.com/resume),
     - Note by the author: "This is for a US-focused resume. CVs for India and other countries have different expectations, although many of the points will be the same."
-- ["Step-by-step resume guide" by Tech Interview Handbook](https://www.techinterviewhandbook.org/resume/guide)
+- ["Step-by-step resume guide" by Tech Interview Handbook](https://www.techinterviewhandbook.org/resume/)
     - Detailed guide on how to set up your resume from scratch, write effective resume content, optimize it, and test your resume
 
 **[⬆ back to top](#table-of-contents)**
@@ -1438,7 +1438,7 @@ You're never really done.
     - [ ] Raft - [An Introduction to the Raft Distributed Consensus Algorithm (video)](https://www.youtube.com/watch?v=P9Ydif5_qvE)
         - [ ] [Easy-to-read paper](https://raft.github.io/)
         - [ ] [Infographic](https://thesecretlivesofdata.com/raft/)
-- [ ] [Consistent Hashing](https://www.tom-e-white.com/2007/11/consistent-hashing.html)
+- [ ] [Consistent Hashing](https://tom-e-white.com/2007/11/consistent-hashing.html)
 - [ ] [NoSQL Patterns](https://horicky.blogspot.com/2009/11/nosql-patterns.html)
 - [ ] Scalability:
     - You don't need all of these. Just pick a few that interest you.
@@ -1635,18 +1635,18 @@ You're never really done.
         - [Tutorial](https://thrift-tutorial.readthedocs.io/en/latest/intro.html)
     - [Protocol Buffers](https://developers.google.com/protocol-buffers/)
         - [Tutorials](https://developers.google.com/protocol-buffers/docs/tutorials)
-    - [gRPC](https://www.grpc.io/)
+    - [gRPC](https://grpc.io/)
         - [gRPC 101 for Java Developers (video)](https://www.youtube.com/watch?v=5tmPvSe7xXQ&list=PLcTqM9n_dieN0k1nSeN36Z_ppKnvMJoly&index=1)
     - [Redis](https://redis.io/)
         - [Tutorial](http://try.redis.io/)
     - [Amazon SQS (queue)](https://aws.amazon.com/sqs/)
     - [Amazon SNS (pub-sub)](https://aws.amazon.com/sns/)
     - [RabbitMQ](https://www.rabbitmq.com/)
-        - [Get Started](https://www.rabbitmq.com/getstarted.html)
+        - [Get Started](https://www.rabbitmq.com/tutorials)
     - [Celery](https://www.celeryproject.org/)
         - [First Steps With Celery](https://docs.celeryproject.org/en/latest/getting-started/first-steps-with-celery.html)
     - [ZeroMQ](https://zeromq.org/)
-        - [Intro - Read The Manual](https://zeromq.org/intro:read-the-manual)
+        - [Intro - Read The Manual](https://zeromq.org/get-started/)
     - [ActiveMQ](https://activemq.apache.org/)
     - [Kafka](https://kafka.apache.org/documentation.html#introduction)
     - [MessagePack](https://msgpack.org/index.html)
@@ -1837,16 +1837,16 @@ You're never really done.
 
 - **SOLID**
     - [ ] [Bob Martin SOLID Principles of Object Oriented and Agile Design (video)](https://www.youtube.com/watch?v=TMuno5RZNeE)
-    - [ ] S - [Single Responsibility Principle](https://www.oodesign.com/single-responsibility-principle.html) | [Single responsibility to each Object](https://www.javacodegeeks.com/2011/11/solid-single-responsibility-principle.html)
+    - [ ] S - [Single Responsibility Principle](https://www.oodesign.com/single-responsibility-principle) | [Single responsibility to each Object](https://www.javacodegeeks.com/2011/11/solid-single-responsibility-principle.html)
         - [more flavor](https://docs.google.com/open?id=0ByOwmqah_nuGNHEtcU5OekdDMkk)
     - [ ] O - [Open/Closed Principle](https://www.oodesign.com/open-close-principle.html)  | [On production level Objects are ready for extension but not for modification](https://en.wikipedia.org/wiki/Open/closed_principle)
         - [more flavor](http://docs.google.com/a/cleancoder.com/viewer?a=v&pid=explorer&chrome=true&srcid=0BwhCYaYDn8EgN2M5MTkwM2EtNWFkZC00ZTI3LWFjZTUtNTFhZGZiYmUzODc1&hl=en)
     - [ ] L - [Liskov Substitution Principle](https://www.oodesign.com/liskov-s-substitution-principle.html) | [Base Class and Derived class follow ‘IS A’ Principle](http://stackoverflow.com/questions/56860/what-is-the-liskov-substitution-principle)
         - [more flavor](http://docs.google.com/a/cleancoder.com/viewer?a=v&pid=explorer&chrome=true&srcid=0BwhCYaYDn8EgNzAzZjA5ZmItNjU3NS00MzQ5LTkwYjMtMDJhNDU5ZTM0MTlh&hl=en)
-    - [ ] I - [Interface segregation principle](https://www.oodesign.com/interface-segregation-principle.html) | Clients should not be forced to implement interfaces they don't use
+    - [ ] I - [Interface segregation principle](https://www.oodesign.com/interface-segregation-principle) | Clients should not be forced to implement interfaces they don't use
         - [Interface Segregation Principle in 5 minutes (video)](https://www.youtube.com/watch?v=3CtAfl7aXAQ)
         - [more flavor](http://docs.google.com/a/cleancoder.com/viewer?a=v&pid=explorer&chrome=true&srcid=0BwhCYaYDn8EgOTViYjJhYzMtMzYxMC00MzFjLWJjMzYtOGJiMDc5N2JkYmJi&hl=en)
-    - [ ] D -[Dependency Inversion principle](https://www.oodesign.com/dependency-inversion-principle.html) | Reduce the dependency In composition of objects.
+    - [ ] D -[Dependency Inversion principle](https://www.oodesign.com/dependency-inversion-principle) | Reduce the dependency In composition of objects.
         - [Why Is The Dependency Inversion Principle And Why Is It Important](http://stackoverflow.com/questions/62539/what-is-the-dependency-inversion-principle-and-why-is-it-important)
         - [more flavor](http://docs.google.com/a/cleancoder.com/viewer?a=v&pid=explorer&chrome=true&srcid=0BwhCYaYDn8EgMjdlMWIzNGUtZTQ0NC00ZjQ5LTkwYzQtZjRhMDRlNTQ3ZGMz&hl=en)
 
@@ -1966,7 +1966,7 @@ Sit back and enjoy.
 - [Stanford: Programming Paradigms (27 videos)](https://www.youtube.com/playlist?list=PL9D558D49CA734A02)
 
 - [Introduction to Cryptography by Christof Paar](https://www.youtube.com/playlist?list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
-    - [Course Website along with Slides and Problem Sets](https://www.crypto-textbook.com/)
+    - [Course Website along with Slides and Problem Sets](https://www.cryptography-textbook.com/)
 
 - [Mining Massive Datasets - Stanford University (94 videos)](https://www.youtube.com/playlist?list=PLLssT5z_DsK9JDLcT8T62VtzwyW9LNepV)
 
@@ -2006,7 +2006,7 @@ Sit back and enjoy.
     - [video](https://www.usenix.org/conference/atc12/technical-sessions/presentation/serebryany)
 - 2013: Spanner: Google’s Globally-Distributed Database:
     - [paper](https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf)
-    - [video](https://www.usenix.org/node/170855)
+    - [video](https://www.usenix.org/conference/osdi12/technical-sessions/presentation/corbett)
 - [2015: Continuous Pipelines at Google](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43790.pdf)
 - [2015: High-Availability at Massive Scale: Building Google’s Data Infrastructure for Ads](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/44686.pdf)
 - [2015: How Developers Search for Code: A Case Study](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43835.pdf)

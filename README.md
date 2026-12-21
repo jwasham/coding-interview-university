@@ -1281,6 +1281,7 @@ Mock Interviews:
 - [Meetapro: Mock interviews with top FAANG interviewers](https://meetapro.com/?utm_source=ciu) - an Airbnb-style mock interview/coaching platform.
 - [Hello Interview: Mock Interviews with Expert Coaches and AI](https://www.hellointerview.com/?utm_source=ciu) - interview directly with AI or with FAANG staff engineers and managers.
 - [Codemia: Practice system design problems with AI or community solutions and feedback](https://codemia.io/?utm_source=ciu) - Practice system design problems via AI practice tool. Share your solution with the community to get human feedback as well.
+- [ManyOffer: Free interview question bank with answer outlines](https://manyoffer.com/tools/interview-questions) - 146 interview questions across behavioral, technical, SQL/data, product, business, and internship; free and no sign-up.
 
 **[⬆ back to top](#table-of-contents)**
 

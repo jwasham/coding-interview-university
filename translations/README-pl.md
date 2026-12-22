@@ -280,7 +280,7 @@ Przeczytaj więcej na temat wyborów tutaj:
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[Zobacz materiały językowe tutaj](programming-language-resources.md)
+[Zobacz materiały językowe tutaj](../programming-language-resources.md)
 
 Poniżej zobaczysz trochę uczenia się C, C ++ i Python, ponieważ uczę się. W grę wchodzi kilka książek, patrz na dole.
 
@@ -316,7 +316,7 @@ Oto moje rekomendacje według języka. Nie mam materiałów dla wszystkich języ
 Jeśli zapoznasz się z jednym z nich, powinieneś mieć całą wiedzę na temat struktur danych i algorytmów, których potrzebujesz, aby zacząć robić problemy z kodowaniem.
 **Możesz pominąć wszystkie wykłady wideo w tym projekcie**, chyba że chcesz recenzję.
 
-[Dodatkowe materiały specyficzne dla języka tutaj.](programming-language-resources.md)
+[Dodatkowe materiały specyficzne dla języka tutaj.](../programming-language-resources.md)
 
 ### C++
 

@@ -312,7 +312,7 @@
 انتخاب کے بارے میں مزید پڑھیں: 
 - [اپنے کوڈنگ انٹرویو کے لیے صحیح زبان کا انتخاب کریں](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[زبان سے متعلق وسائل یہاں دیکھیں](programming-language-resources.md)
+[زبان سے متعلق وسائل یہاں دیکھیں](../programming-language-resources.md)
 
 ## ڈیٹا سٹرکچرز اور الگورتھم کے لیے کتابیں
 

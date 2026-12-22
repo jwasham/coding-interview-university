@@ -318,7 +318,7 @@
 
 - [तुमच्या कोडिंग साक्षात्कारासाठी योग्य भाषा निवडा](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[भाषा-विशिष्ट संसाधनांसाठी येथे पहा](programming-language-resources.md)
+[भाषा-विशिष्ट संसाधनांसाठी येथे पहा](../programming-language-resources.md)
 
 ## डेटा संरचना आणि अ‍ॅल्गोरिदमसाठी पुस्तके
 

@@ -270,7 +270,7 @@ Leia mais sobre as escolhas:
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[Veja recursos de linguagens aqui](programming-language-resources.md)
+[Veja recursos de linguagens aqui](../programming-language-resources.md)
 
 Você vai ver aprendizado de C, C++ e Python incluído abaixo, porque é o que estou aprendendo. Tem alguns livros envolvidos, veja no final.
 

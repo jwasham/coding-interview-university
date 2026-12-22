@@ -631,7 +631,7 @@ Siz tilde öte ıñğaylı jäne bilimdi bolwıñız kerek.
 Таңдау туралы толығырақ оқыңыз:
 - [Кодтау сұхбаты үшін дұрыс тілді таңдаңыз](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[Тілге қатысты ресурстарды осы жерден қараңыз](programming-language-resources.md)
+[Тілге қатысты ресурстарды осы жерден қараңыз](../programming-language-resources.md)
 
 ## Деректер құрылымдары мен алгоритмдерге арналған кітаптар
 
@@ -668,7 +668,7 @@ Siz tilde öte ıñğaylı jäne bilimdi bolwıñız kerek.
 Tañdaw twralı tolığıraq oqıñız:
 - [Kodtaw suxbatı üşin durıs tildi tañdañız](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[Tilge qatıstı reswrstardı osı jerden qarañız](programming-language-resources.md)
+[Tilge qatıstı reswrstardı osı jerden qarañız](../programming-language-resources.md)
 
 ## Derekter qurılımdarı men algorïtmderge arnalğan kitaptar
 

@@ -314,7 +314,7 @@
 درباره انتخاب ها بیشتر بخوانید: 
 - [زبان مناسب برای مصاحبه کدنویسی خود را انتخاب کنید](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[منابع مخصوص هر زبان را اینجا ببینید](programming-language-resources.md)
+[منابع مخصوص هر زبان را اینجا ببینید](../programming-language-resources.md)
 
 ## کتاب های مربوط به ساختمان داده و الگوریتم
 

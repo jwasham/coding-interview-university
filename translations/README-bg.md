@@ -329,7 +329,7 @@ pобхождам графи. Ако трябваше да напиша сорт
 
 - [Изберете правилния език за вашето интервю по програмиране](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[Вижте ресурси за специфични езици тук](programming-language-resources.md)
+[Вижте ресурси за специфични езици тук](../programming-language-resources.md)
 
 ## Книги за структури от данни и алгоритми
 

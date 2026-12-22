@@ -322,7 +322,7 @@ Jy moet baie gemaklik in die taal wees en kundig.
 Lees meer oor besluite:
 - [Choose the Right Language for Your Coding Interview](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[Sien taal-spesifieke hulpbronne hier](programming-language-resources.md)
+[Sien taal-spesifieke hulpbronne hier](../programming-language-resources.md)
 
 ## Boeke vir Datastrukture en Algoritmes
 

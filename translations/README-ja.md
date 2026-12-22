@@ -243,7 +243,7 @@
 選択肢について詳しくは、次を参照してください。
 - [Choose the Right Language for Your Coding Interview](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[ここで言語固有のリソースを参照してください](programming-language-resources.md)
+[ここで言語固有のリソースを参照してください](../programming-language-resources.md)
 
 ## データ構造とアルゴリズムに関する書籍
 

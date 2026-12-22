@@ -279,7 +279,7 @@
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[程式語言相關資源](programming-language-resources.md)
+[程式語言相關資源](../programming-language-resources.md)
 
 因為我正在學習C、C++以及Python，所以下面會出現一些有關於這些程式語言的資源。
 
@@ -314,7 +314,7 @@
 
 如果你讀過以下其中一本，你應該已經具備了所有解決coding問題所需要的資料結構與演算法的知識。除非你想要複習，否則**你可以跳過這個計畫中所有的教學影片**。
 
-[額外程式語言精進資源](programming-language-resources.md)
+[額外程式語言精進資源](../programming-language-resources.md)
 
 ### C++
 

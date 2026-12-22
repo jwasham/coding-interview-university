@@ -293,7 +293,7 @@ YouTube 온라인 강의 동영상과 같이 무료이고 항상 접근 가능�
 언어 선택에 도움이 될 만한 읽을 거리들
 - [코딩 면접을 위해 맞는 언어 고르기](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[프로그래밍 언어 참고목록](programming-language-resources.md)
+[프로그래밍 언어 참고목록](../programming-language-resources.md)
 
 ## 자료구조와 알고리즘에 대한 도서
 

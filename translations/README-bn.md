@@ -311,7 +311,7 @@ https://github.com/jwasham/coding-interview-university
 
 - [আপনার কোডিং সাক্ষাত্কারের জন্য সঠিক ল্যাংগুয়েজ সম্পর্কে জানুন](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/)
 
-[ভাষা অনুসারে রিসোর্স এখানে পাবেন](programming-language-resources.md)
+[ভাষা অনুসারে রিসোর্স এখানে পাবেন](../programming-language-resources.md)
 
 ## ডাটা স্ট্রাকচার এবং এ্যালগোরিদম এর বইসমুহ
 

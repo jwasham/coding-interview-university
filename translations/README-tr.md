@@ -303,7 +303,7 @@ Seçenekler hakkında daha fazlasını okuyun:
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[Dil kaynaklarına buradan göz atın](programming-language-resources.md)
+[Dil kaynaklarına buradan göz atın](../programming-language-resources.md)
 
 Aşağıda C, C++ ve Python öğreniminin dahil olduğunu göreceksiniz, çünkü ben öğreniyorum. Alta bakarsanız bir kaç kitap dahil edilmiştir.
 
@@ -337,7 +337,7 @@ Birini seçin:
 Eğer bunlardan birini okursanız, kodlama problemlerini yapmaya başlamanız için gereken tüm veri yapılarına ve algoritma bilgisine sahip olmanız gerekir.
 İnceleme yapmak istemiyorsanız **bu projedeki bütün video derslerini atlayabilirsiniz**
 
-[Spesifik dillere özgü ek kaynaklar burada.](programming-language-resources.md)
+[Spesifik dillere özgü ek kaynaklar burada.](../programming-language-resources.md)
 
 ### C++
 

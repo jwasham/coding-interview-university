@@ -258,7 +258,7 @@ Data Structure ទាំងអស់ដែលខ្ញុំធ្លាប់�
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[មើលធនធានភាសានៅទីនេះ](programming-language-resources.md)
+[មើលធនធានភាសានៅទីនេះ](../programming-language-resources.md)
 
 អ្នកនឹងឃើញការរៀន C, C ++ និង Python ខាងក្រោមព្រោះខ្ញុំកំពុងរៀន។ មានសៀវភៅពីរបីដែលពាក់ព័ន្ធសូមមើលនៅខាងក្រោម។
         
@@ -307,7 +307,7 @@ Data Structure ទាំងអស់ដែលខ្ញុំធ្លាប់�
 
 **អ្នកអាចរំលងការបង្រៀនវីដេអូទាំងអស់នៅក្នុងគម្រោងនេះ** លើកលែងតែអ្នកចង់ពិនិត្យឡើងវិញ។
 
-[ធនធានភាសាជាក់លាក់នៅទីនេះ។](programming-language-resources.md)
+[ធនធានភាសាជាក់លាក់នៅទីនេះ។](../programming-language-resources.md)
 
 ---
 

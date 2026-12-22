@@ -276,7 +276,7 @@ Lee más acerca de opciones:
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[Vea recursos de programas aquí](programming-language-resources.md)
+[Vea recursos de programas aquí](../programming-language-resources.md)
 
 Verá algunos materiales de aprendizaje de C, C++ y Python abajo, porque estoy aprendiendo. Hay algunos libros involucrados, ve al final.
 
@@ -329,7 +329,7 @@ Si tiene más tiempo (Yo quiero este libro):
 Si ha leído alguno de estos, probablemente tenga todos los conocimientos de estructuras de datos y algoritmos que necesitará para resolver problemas de codificación.
 **Puede saltarse todas las video-lecturas en este proyecto**, a menos que quiera una crítica.
 
-[Recursos adicionales específicos del lenguaje aquí.](programming-language-resources.md)
+[Recursos adicionales específicos del lenguaje aquí.](../programming-language-resources.md)
 
 ### C++
 

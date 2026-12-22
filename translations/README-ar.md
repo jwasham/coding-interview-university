@@ -314,7 +314,7 @@
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[شاهد مصادر اللغات من هنا](programming-language-resources.md)
+[شاهد مصادر اللغات من هنا](../programming-language-resources.md)
 
 You'll see some C, C++, and Python learning included below, because I'm learning. There are a few books involved, see the bottom.
 
@@ -351,7 +351,7 @@ You'll see some C, C++, and Python learning included below, because I'm learning
 إذا قرأت واحدا فقط من هذه المصارد، سيكون لديك كل الهياكل البيانية والخوارزميات للبدء في المشاكل البرمجية.
 **يمكن تخطي كل محاضرات الفديو في هذا المشروع**، في حالة إذا لا تريد أن تلقي النظر عليهم
 
-[Additional language-specific resources here.](programming-language-resources.md)
+[Additional language-specific resources here.](../programming-language-resources.md)
 
 ### C++
 

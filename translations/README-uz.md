@@ -262,7 +262,7 @@ To'g'ri tanlov haqida ko'proq o'qishingiz uchun manbalar:
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[Dasturlash tillari bo'yicha manbalar](programming-language-resources.md)
+[Dasturlash tillari bo'yicha manbalar](../programming-language-resources.md)
 
 Quyida berilgan kitoblar ro'yxatida o'zim o'rganayotgan C, C++, va Python ga oid manbalarni ko'rishingiz mumkin.
 
@@ -297,7 +297,7 @@ Mening tilga oid tavsiyalarim. Menda barcha tillar uchun resurslar yo'q shuning 
 Agar siz bulardan birini o'qib chiqsangiz, masalalarni yechishda kerak bo'lgan barcha data strukturalar va algoritmlari bo'yicha bilimlarga ega bo'lishingiz kerak.
 **Loyihadagi video resurslarni o'tkazib yuborishingiz mumkin**, agar ko'rib chiqishni xohlamasangiz.
 
-[Tilga oid qo'shimcha resurslar.](programming-language-resources.md)
+[Tilga oid qo'shimcha resurslar.](../programming-language-resources.md)
 
 ### C++
 

@@ -294,7 +294,7 @@ Lis à propos vos choix:
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 - https://www.quora.com/What-is-the-best-language-to-program-in-for-an-in-person-Google-interview
 
-[Regarde les ressources pour chaque langue ici](programming-language-resources.md)
+[Regarde les ressources pour chaque langue ici](../programming-language-resources.md)
 
 Vous voyez C, C++ et Python en dessous, parce que j'apprends. Il y a quelques livres qui vont t'aider, regarde en dessous.
 
@@ -352,7 +352,7 @@ Si vous avez plus de temps (Je veux ce livre):
 Si vous lisez un d'eux, vous devez d'abord avoir toutes les connaissances sur les structures de données et les algorithmes pour pouvoir résoudre des problèmes de codage.
 **Vous pouvez passer toutes les vidéos de cours de ce projet**, à moins que vous voulez un avis.
 
-[Additional language-specific resources here.](programming-language-resources.md)
+[Additional language-specific resources here.](../programming-language-resources.md)
 
 ### C++
 

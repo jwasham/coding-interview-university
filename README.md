@@ -1444,10 +1444,10 @@ You're never really done.
     - You don't need all of these. Just pick a few that interest you.
     - [ ] [Great overview (video)](https://www.youtube.com/watch?v=-W9F__D3oY4)
     - [ ] Short series:
-        - [Clones](https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones)
-        - [Database](https://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database)
-        - [Cache](https://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache)
-        - [Asynchronism](https://www.lecloud.net/post/9699762917/scalability-for-dummies-part-4-asynchronism)
+        - [Clones](https://web.archive.org/web/20210203151425/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones)
+        - [Database](https://web.archive.org/web/20201124075457/https://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database)
+        - [Cache](https://web.archive.org/web/20201124164731/https://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache)
+        - [Asynchronism](https://web.archive.org/web/20201127015938/https://www.lecloud.net/post/9699762917/scalability-for-dummies-part-4-asynchronism)
     - [ ] [Scalable Web Architecture and Distributed Systems](https://www.aosabook.org/en/distsys.html)
     - [ ] [Fallacies of Distributed Computing Explained](https://pages.cs.wisc.edu/~zuyu/files/fallacies.pdf)
     - [ ] [Jeff Dean - Building Software Systems At Google and Lessons Learned (video)](https://www.youtube.com/watch?v=modXC5IWTJI)

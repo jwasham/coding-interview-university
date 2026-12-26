@@ -82,23 +82,21 @@
     - [动态规划](#动态规划dynamic-programming)
     - [设计模式](#设计模式)
     - [组合 & 概率](#组合combinatorics-n-中选-k-个--概率probability)
-    - [NP, NP-完全和近似算法](#np-np-完全和近似算法)
+    - [NP, NP-完全和近似算法](#np-np-completeness和近似算法)
     - [缓存](#缓存cache)
     - [进程和线程](#进程processe和线程thread)
     - [测试](#测试)
-    - [调度](#调度)
     - [字符串搜索和操作](#字符串搜索和操作)
     - [字典树（Tries）](#字典树tries)
     - [浮点数](#浮点数)
     - [Unicode](#unicode)
-    - [字节顺序](#字节序Endianness)
+    - [字节顺序](#字节序endianness)
     - [网络](#网络视频)
 - [最终复习](#最终复习)
 
 ### 获得工作机会
 
 - [更新你的简历](#更新你的简历)
-- [找工作](#找工作)
 - [面试流程与一般面试准备](#面试流程与一般面试准备)
 - [当面试来临的时候](#当面试来临的时候)
 - [问面试官的问题](#问面试官的问题)
@@ -109,21 +107,21 @@
 ### 可选的额外主题和资源
 
 - [额外书籍](#额外书籍)
-- [系统设计、可扩展性和数据处理](#系统设计、可扩展性和数据处理)
+- [系统设计、可扩展性和数据处理](#系统设计可扩展性和数据处理)
 - [附加学习](#附加学习)
     - [编译器](#编译器)
     - [Emacs and vi(m)](#emacs-and-vim)
     - [Unix 命令行工具](#unix-命令行工具)
     - [信息论](#信息论-视频)
     - [奇偶校验位 & 汉明码 (视频)](#奇偶校验位--汉明码-视频)
-    - [系统熵值](#系统熵值Entropy)
+    - [系统熵值](#系统熵值entropy)
     - [密码学](#密码学)
     - [压缩](#压缩)
     - [计算机安全](#计算机安全)
     - [垃圾回收](#垃圾回收)
     - [并行编程](#并行编程)
     - [消息传递，序列化和队列化的系统](#消息传递序列化和队列系统)
-    - [A*搜索算法](#a*搜索算法)
+    - [A*搜索算法](#a搜索算法)
     - [快速傅里叶变换](#快速傅里叶变换)
     - [布隆过滤器](#布隆过滤器)
     - [HyperLogLog](#hyperloglog)
@@ -399,7 +397,7 @@
 你需要将所学知识应用于解决问题，否则你会忘记。我曾经犯过这个错误。
 
 一旦你学完一个主题，并且对它有了一定的掌握，比如 **链表（linked lists）**:
-1. 打开其中一本[编程面试书籍](#interview-prep-books)（或下方列出的编程问题网站之一）。
+1. 打开其中一本[编程面试书籍](#面试准备书籍)（或下方列出的编程问题网站之一）。
 1. 请先做2或3个关于链表的问题。
 1. 继续学习下一个主题。
 1. 稍后，回来再做另外2或3个链表问题。
@@ -442,7 +440,7 @@
 
     这是为什么？我还没有准备好面试。
 
-[那就回去阅读这部分。](#3-do-coding-interview-questions-while-youre-learning)
+[那就回去阅读这部分。](#3-在学习过程中做编程面试题)
 
 为什么你需要练习编程问题：
 - 识别问题，并确定合适的数据结构和算法
@@ -468,7 +466,7 @@
 
 ## 编程问题
 
-别忘了参考你的主要编程面试书籍[这里](#interview-prep-books).
+别忘了参考你的主要编程面试书籍[这里](#面试准备书籍).
 
 解决问题：
 - [如何找到解决方案](https://www.topcoder.com/thrive/articles/How%20To%20Find%20a%20Solution)
@@ -1385,7 +1383,7 @@
     - [ ] Twitter:
         - [O'Reilly MySQL CE 2011: Jeremy Cole, "Big and Small Data at @Twitter" (视频)](https://www.youtube.com/watch?v=5cKTP36HVgI)
         - [时间轴扩展](https://www.infoq.com/presentations/Twitter-Timeline-Scalability)
-    - 欲知更多信息，请参阅[Video Series](#video-series) 部分中的“Mining Massive Datasets”视频系列
+    - 欲知更多信息，请参阅[Video Series](#视频系列) 部分中的“Mining Massive Datasets”视频系列
 - [ ] 练习系统设计过程：以下是一些建议您在纸上尝试的想法，每个想法都有一些关于如何在现实世界中处理的文档：
     - 复习: [The System Design Primer](https://github.com/donnemartin/system-design-primer)
     - [HiredInTech的系统设计](http://www.hiredintech.com/system-design/)

@@ -750,7 +750,7 @@ iOS वर $25 खर्च होते परंतु इतर प्ले�
     - [ ] [बायनरी शोध झाडातून मूल्य काढा (व्हिडिओ)](https://www.youtube.com/watch?v=gcULXE7ViZw&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=36)
     - [ ] [बायनरी शोध झाडातील आगामी स्वयं (व्हिडिओ)](https://www.youtube.com/watch?v=5cPbNCrdotA&index=37&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
   - [ ] कार्यान्वित:
-    - [ ] [insert // झाडात मूल्य घाला](https://leetcode.com/problems/insert-into-a-binary-search-tree/submissions/987660183/)
+    - [ ] [insert // झाडात मूल्य घाला](https://leetcode.com/problems/insert-into-a-binary-search-tree/)
     - [ ] get_node_count // संग्रहित मूल्यांची कोणतीही संख्या मिळवा
     - [ ] print_values // मूल्यांचा झाडातून प्रिंट करा, किमान ते जास्त
     - [ ] delete_tree

@@ -769,7 +769,7 @@ nếu bạn có thể xác định độ phức tạp thời gian chạy của c
         - [ ] [Xác định nút tiếp theo một nút cho trước khi duyệt cây inorder (Inorder Successor in a binary search tree) - video](https://www.youtube.com/watch?v=5cPbNCrdotA&index=37&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P)
     - [ ] Cài đặt:
 
-        - [ ] [`insert` // thêm giá trị vào cây](https://leetcode.com/problems/insert-into-a-binary-search-tree/submissions/987660183/)
+        - [ ] [`insert` // thêm giá trị vào cây](https://leetcode.com/problems/insert-into-a-binary-search-tree/)
         - [ ] `get_node_count` // lấy số lượng nút trong cây
         - [ ] `print_values` // In ra gíá trị trong cây, từ nhỏ nhất đến lớn nhất
         - [ ] `delete_tree` // Xóa cây

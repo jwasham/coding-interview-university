@@ -1043,7 +1043,7 @@ Você ganhará mais prática com grafos no livro do Skiena (veja a seção de li
         - Necessidades de recurso de threads (o mesmo que acima (menos stack) com outras threads no mesmo processo, mas cada um tem seu próprio pc, contador de stack, registros, e stack)
         - Bifurcação nada mais é que COW (copy-on-write) (somente leitura) até que o novo processo escreva na memória, depois ela faz uma cópia completa.
         - Troca de contexto
-            - [Como a troca de contexto é iniciada pelo sistema operacional e componentes de hardware subjacentes](https://www.javatpoint.com/what-is-the-context-switching-in-the-operating-system)
+            - [Como a troca de contexto é iniciada pelo sistema operacional e componentes de hardware subjacentes](https://www.tpointtech.com/what-is-the-context-switching-in-the-operating-system)
     - [ ] [threads em C++ (série- 10 vídeos)](https://www.youtube.com/playlist?list=PL5jc9xFGsL8E12so1wlMS0r0hTQoJL74M)
     - [ ] simultaneidade (ou concorrência) em Python (vídeos):
         - [ ] [Short series on threads](https://www.youtube.com/playlist?list=PL1H1sBF1VAKVMONJWJkmUh6_p8g4F2oy1) (Pequena série sobre threads)

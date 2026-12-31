@@ -50,9 +50,15 @@ jobs:
           ## Avoid rate limiting when checking github.com links
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Lychee's exit code
-        ## https://github.com/lycheeverse/lychee#exit-codes
-        run: echo Lychee exit with ${{ steps.lychee.outputs.exit_code }}
+      - name: Check that Lychee completed the scan
+        env:
+          EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          # Lychee returns 0 for clean links and 2 for broken links.
+          if [[ "$EXIT_CODE" != 0 && "$EXIT_CODE" != 2 ]]; then
+            echo "::error::Lychee failed to complete the scan (exit code: ${EXIT_CODE:-missing})."
+            exit 1
+          fi
 
       - name: Find the last report issue open
         id: last_issue

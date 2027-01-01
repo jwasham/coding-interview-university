@@ -1628,8 +1628,8 @@
         而这些数据结构都提供了最坏情况下的保障；
         例如，许多用于计算几何学的数据结构都可以基于红黑树，
         而目前 Linux 内核所采用的完全公平调度器（the Completely Fair Scheduler）也使用到了该种树。
-        在 Java 8中，Collection HashMap也从原本用Linked List实现，
-        储存特定元素的哈希码，改为用红黑树实现。
+        从 Java 8 开始，OpenJDK 的 `HashMap` 在哈希表容量足够大时，可以将桶内过长的链表转为红黑树。
+        不同的键可能落在同一个桶中。用相等的键再次调用 `put` 只会更新已有的值。
         - [Aduni —— 算法 —— 课程4（该链接直接跳到开始部分）（视频）](https://youtu.be/1W3x0f_RmUo?list=PLFDnELG9dpVxQCxuD-9BSy2E7BWY3t5Sm&t=3871)
         - [Aduni —— 算法 —— 课程5（视频）](https://www.youtube.com/watch?v=hm2GHwyKF1o&list=PLFDnELG9dpVxQCxuD-9BSy2E7BWY3t5Sm&index=5)
         - [黑树（Black Tree）](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)

@@ -1423,6 +1423,7 @@ You're never really done.
         - performance analysis and optimization
 - [ ] **START HERE**: [The System Design Primer](https://github.com/donnemartin/system-design-primer)
 - [ ] [System Design from HiredInTech](https://www.hiredintech.com/system-design/)
+- [ ] [Scalability: finding the first bottleneck](https://www.faangplus.com/practice/hld/key-concepts/system-design-principles/topic-pages/system-design-principles-scalability) — A worked example of scaling reads, writes, and file uploads.
 - [ ] [How Do I Prepare To Answer Design Questions In A Technical Interview?](https://www.quora.com/How-do-I-prepare-to-answer-design-questions-in-a-technical-interview?redirected_qid=1500023)
 - [ ] [8 steps guide to ace your system design interview](https://javascript.plainenglish.io/8-steps-guide-to-ace-a-system-design-interview-7a5a797f4d7d)
 - [ ] [Database Normalization - 1NF, 2NF, 3NF and 4NF (video)](https://www.youtube.com/watch?v=UrYLYV7WSHM)
